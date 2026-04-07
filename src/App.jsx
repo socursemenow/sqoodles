@@ -106,16 +106,7 @@ const Bold = ({ children }) => <span style={{ fontWeight: 600, color: T.color.gr
 const Logo = ({ size = 60, glow = false }) => (
   <div style={{ position: "relative", display: "inline-flex" }}>
     {glow && <div style={{ position: "absolute", inset: -10, borderRadius: "50%", background: "radial-gradient(circle, rgba(245,197,66,0.25) 0%, transparent 70%)", filter: "blur(8px)" }} />}
-    <svg width={size} height={size} viewBox="0 0 100 100" fill="none" style={{ position: "relative" }}>
-      <ellipse cx="50" cy="62" rx="32" ry="24" fill={T.color.gold} stroke={T.color.green} strokeWidth="3"/>
-      <ellipse cx="50" cy="60" rx="30" ry="12" fill={T.color.goldLight} stroke={T.color.green} strokeWidth="2.5"/>
-      <path d="M30 55 Q35 40 42 48 Q48 35 55 47 Q60 36 65 46 Q72 38 72 55" stroke={T.color.green} strokeWidth="3" fill={T.color.goldLight} strokeLinecap="round"/>
-      <circle cx="72" cy="38" r="6" fill={T.color.greenLight} stroke={T.color.green} strokeWidth="2"/>
-      <path d="M72 32 L74 26" stroke={T.color.green} strokeWidth="2" strokeLinecap="round"/>
-      <path d="M39 68 Q41 72 44 68" stroke={T.color.green} strokeWidth="2.5" fill="none" strokeLinecap="round"/>
-      <path d="M56 68 Q58 72 61 68" stroke={T.color.green} strokeWidth="2.5" fill="none" strokeLinecap="round"/>
-      <path d="M42 77 Q50 83 58 77" stroke={T.color.green} strokeWidth="2.5" fill="none" strokeLinecap="round"/>
-    </svg>
+    <img src="/logo.png" alt="Sqoodles Logo" style={{ width: size, height: size, objectFit: "contain", position: "relative" }} />
   </div>
 );
 
